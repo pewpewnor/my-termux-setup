@@ -1,6 +1,6 @@
 ## How To Transfer File Using Netcat
 
-- Make sure both devices are connected to the same wifi / network
+- Make sure both devices are connected to the same wifi / network (e.g. mobile hotspot)
 - [Optional] On phone / termux: `cd storage/downloads`
 - On phone / termux: `nc -l -p 1234 > output.zip` where `1234` is the port
 - Look up your phone's ip address in the settings, let's say it's `192.168.0.1`
