@@ -11,6 +11,9 @@
 - Run `termux-change-repo` then select mirrors
 - Now `pkg update` should work
 
+You may also use script:
+`https://raw.githubusercontent.com/pewpewnor/my-termux-setup/refs/heads/main/transfer.sh`
+
 # Termux Setup
 
 ## Download Termux
