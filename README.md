@@ -6,13 +6,14 @@
 - Look up your phone's ip address in the settings, let's say it's `192.168.0.1`
 - On pc / sender: `pv input.zip | nc 192.168.0.1 1234 -w 1` you can also use `cat` instead of `pv`
 
+You may also use script:
+<br />
+`https://raw.githubusercontent.com/pewpewnor/my-termux-setup/refs/heads/main/transfer.sh`
+
 ## How To Fix Unable To Update
 
 - Run `termux-change-repo` then select mirrors
 - Now `pkg update` should work
-
-You may also use script:
-`https://raw.githubusercontent.com/pewpewnor/my-termux-setup/refs/heads/main/transfer.sh`
 
 # Termux Setup
 
